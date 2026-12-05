@@ -1,0 +1,370 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  color: #2a2a2a;
+  line-height: 1.6;
+}
+
+/* ===== ШАПКА ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #8b4513;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  color: #2a2a2a;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.nav a:hover { color: #8b4513; }
+
+.phone {
+  color: #8b4513;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===== ГЛАВНЫЙ ЭКРАН ===== */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('../images/fon2.jpg') center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #8b4513;
+  color: #fff;
+  padding: 14px 32px;
+  text-decoration: none;
+  border-radius: 4px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.btn:hover { background: #6b3410; }
+
+/* ===== СЕКЦИИ ===== */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.section h2 {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #8b4513;
+}
+
+/* ===== О НАС ===== */
+.about-wrap {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-photo {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.4s;
+  display: block;
+}
+
+.about-photo:hover img {
+  transform: scale(1.05);
+}
+
+.about-text { flex: 1; }
+
+.about-text h2 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.about-list {
+  list-style: none;
+  padding: 0;
+}
+
+.about-list li {
+  font-size: 16px;
+  padding: 8px 0;
+  color: #2a2a2a;
+}
+
+/* ===== МЕНЮ ===== */
+.dishes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.dish {
+  background: #fdf8f0;
+  padding: 0;
+  border-radius: 8px;
+  border-left: 4px solid #8b4513;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.dish img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.dish h3 {
+  font-size: 22px;
+  margin: 16px 24px 8px;
+}
+
+.dish p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 24px 12px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #8b4513;
+  margin: 0 24px 24px;
+}
+
+/* ===== ЦИТАТА ШЕФА ===== */
+.chef-quote {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 22px;
+  font-style: italic;
+  color: #8b4513;
+  padding: 0 20px;
+}
+
+.chef-quote footer {
+  font-size: 14px;
+  color: #999;
+  margin-top: 12px;
+  font-style: normal;
+}
+
+/* ===== ФОРМА БРОНИ ===== */
+.booking form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking input {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.booking input:focus {
+  outline: none;
+  border-color: #8b4513;
+}
+
+#success {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== КОНТАКТЫ ===== */
+#contacts p {
+  text-align: center;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+#contacts iframe {
+  margin-top: 20px;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* ===== ПОДВАЛ ===== */
+.footer {
+  background: #2a2a2a;
+  color: #ccc;
+  text-align: center;
+  padding: 30px;
+}
+
+.footer a {
+  color: #8b4513;
+  text-decoration: none;
+}
+
+max-width: 768px {
+
+  .header {
+    flex-direction: column !important;
+    gap: 10px;
+    padding: 15px 10px;
+    text-align: center;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .phone {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+
+  /* 2. ГЛАВНЫЙ ЭКРАН  */
+  .hero {
+    padding: 60px 15px;
+  }
+
+  .hero h1 {
+    font-size: 24px !important;
+    line-height: 1.3;
+    word-break: break-word;
+    margin-bottom: 15px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  /* 3. СЕКЦИИ */
+  .section {
+    padding: 40px 15px;
+  }
+
+  .section h2 {
+    font-size: 26px;
+  }
+
+  /* 4. О НАС — в колонку */
+  .about-wrap {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-photo img {
+    height: 220px;
+  }
+
+  .about-text h2 {
+    text-align: center;
+  }
+}
+  /* 5. СТАТИСТИКА — друг под другом */
+  .stats {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* 6. МЕНЮ — по одной карточке */
+  .dishes {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* 7. ФОРМА */
+  .booking input,
+  .booking .btn {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+.stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 24px;
+}
+.stats strong {
+  font-size: 28px;
+  color: #8b4513;
+  display: block;
+}

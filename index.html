@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ясмина — узбекская кухня в Стерлитамаке</title>
+  <link rel="stylesheet" href="css/yasmina.css">
+</head>
+<body id="top">
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="logo">Ясмина</div>
+    <nav class="nav">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#booking">Бронь</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a href="tel:+79000000000" class="phone">+7 900 000-00-00</a>
+  </header>
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero">
+    <h1>Узбекская кухня <br>
+в самом сердце Стерлитамака</h1>
+    <p>Плов, лагман, шашлык — готовим по домашним рецептам</p>
+    <a href="#booking" class="btn" style="margin-top: 20px;">Забронировать столик</a>
+  </section>
+
+  <!-- О НАС -->
+  <section id="about" class="section">
+    <div class="about-wrap">
+
+      <div class="about-photo">
+        <img src="images/fon.jpg"
+             alt="Интерьер ресторана Ясмина">
+      </div>
+
+      <div class="about-text">
+        <h2>О нас</h2>
+        <p>
+          «Ясмина» — это семейный ресторан узбекской и кавказской кухни.
+          Готовим по традиционным рецептам, используем свежее мясо и настоящие специи.
+        </p>
+        <ul class="about-list">
+          <li>✓ Готовим на живом огне</li>
+          <li>✓ Свежие продукты каждый день</li>
+          <li>✓ Уютный зал для семьи и праздников</li>
+          <li>✓ Банкеты и дни рождения</li>
+        </ul>
+
+        <div class="stats">
+        <div><strong>10</strong> лет на рынке</div>
+        <div><strong>50 000+</strong> гостей</div>
+        <div><strong>4.4★</strong> рейтинг</div>
+      </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- МЕНЮ -->
+  <section id="menu" class="section menu">
+    <h2>Меню</h2>
+    <div class="dishes">
+
+      <div class="dish">
+        <img src="images/plov.jpg" alt="Плов">
+        <h3>Плов</h3>
+        <p>Классический узбекский, с бараниной</p>
+        <span class="price">450 ₽</span>
+      </div>
+
+      <div class="dish">
+        <img src="images/lagman.jpg" alt="Лагман">
+        <h3>Лагман</h3>
+        <p>С домашней лапшой и говядиной</p>
+        <span class="price">380 ₽</span>
+      </div>
+
+      <div class="dish">
+        <img src="images/shashlik.jpg" alt="Шашлык">
+        <h3>Шашлык</h3>
+        <p>Из баранины, на углях</p>
+        <span class="price">350 ₽</span>
+      </div>
+
+      <div class="dish">
+        <img src="images/manti.jpg" alt="Манты">
+        <h3>Манты</h3>
+        <p>С мясом, ручная лепка</p>
+        <span class="price">320 ₽</span>
+      </div>
+
+      <div class="dish">
+        <img src="images/samsa.jpg" alt="Самса">
+        <h3>Самса</h3>
+        <p>Слоёная, из тандыра</p>
+        <span class="price">120 ₽</span>
+      </div>
+
+      <div class="dish">
+        <img src="images/tea.jpg" alt="Чай">
+        <h3>Чай с выпечкой</h3>
+        <p>Зелёный, с восточными сладостями</p>
+        <span class="price">250 ₽</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ЦИТАТА ШЕФА -->
+  <section class="section">
+    <blockquote class="chef-quote">
+      «Мы готовим так, как готовили бы для своей семьи»
+      <footer>— Шеф-повар</footer>
+    </blockquote>
+  </section>
+
+  <!-- БРОНИРОВАНИЕ -->
+  <section id="booking" class="section booking">
+    <h2>Забронировать столик</h2>
+    <form id="bookingForm" novalidate>
+      <input type="text" id="name" placeholder="Ваше имя">
+      <input type="tel" id="phone" placeholder="Телефон">
+      <input type="date" id="date">
+      <button type="submit" class="btn">Забронировать</button>
+      <p id="success"></p>
+    </form>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section id="contacts" class="section">
+    <h2>Контакты</h2>
+    <p>Стерлитамак, ул. Западная, 4В</p>
+    <p>Ежедневно с 10:00 до 23:00</p>
+    <iframe
+      src="https://yandex.ru/map-widget/v1/?text=Стерлитамак%20Западная%204В"
+      width="100%"
+      height="300"
+      loading="lazy"
+      title="Карта — Ясмина">
+    </iframe>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <p>© 2026 Ясмина · Стерлитамак</p>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <script src="js/yasmina.js"></script>
+</body>
+</html>
